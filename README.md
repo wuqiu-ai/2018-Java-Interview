@@ -55,6 +55,7 @@ PS：除开知识点，一定要准备好以下内容：
 ### 项目举例
 * [秒杀架构](https://github.com/xbox1994/2018-Java-Interview/blob/master/MD/秒杀架构.md)
 * [搜索引擎](https://github.com/xbox1994/2018-Java-Interview/blob/master/MD/搜索引擎.md)
+* [短链接系统设计](https://github.com/xbox1994/2018-Java-Interview/blob/master/MD/短链接系统设计.md)
 ### 其他面试问题
 * [从按下回车开始，到浏览器呈现出网页之间的发生了什么](http://www.wangtianyi.top/blog/2017/10/22/cong-urlkai-shi-,ding-wei-shi-jie/)
 * [问题排查](https://github.com/xbox1994/2018-Java-Interview/blob/master/MD/问题排查.md)
